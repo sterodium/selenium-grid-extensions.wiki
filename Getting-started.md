@@ -1,7 +1,7 @@
 # Table of contents
 * [Binaries](#binaries)
 * [Sikuli extension client](#sikuli-extension-client)
-* [File extension client](#sile-extension-client)
+* [File extension client](#file-extension-client)
 
 # Binaries
 
